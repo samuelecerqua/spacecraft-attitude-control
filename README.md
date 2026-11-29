@@ -6,6 +6,4 @@ Team: Marco Bosoni, Cristian Cannavò, Gioele Costantino Bordogna, Samuele Cerqu
 
 MATLAB® and Simulink® model of the attitude dynamics and control of a nadir-pointing GNSS microsatellite in MEO: sensor and actuator error models, three-axis reaction-wheel control, detumbling and slew manoeuvres, validated through Monte Carlo analysis.
 
-![Monte Carlo results](figures/montecarlo.png)
-
 Code not published (team work).
